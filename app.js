@@ -7,6 +7,7 @@ const FILES = {
   resume:       { t: 'Resume',                                   f: 'RESUME.pdf' },
   appreciation: { t: 'Appreciation Letter — NCRB',               f: 'Appreciation letter (National Crime Records Bureau).pdf' }, // ← CHANGE to full file name + extension
   ncrbCert:     { t: 'Cyber Security Internship — NCRB',         f: 'Cyber Security Internship Certificate(National Crime Records Bureau).png' }, // ← CHANGE to full file name + extension
+  tekloomy:     { t: 'Internship Certificate — Tekloomy (AICTE)', f: 'Tekloomy (OPC) Private Limited.pdf' },
   criai:        { t: 'Internship Certificate — CRIAI',           f: 'CRIAI_Certificate.png' },
   shentilinix:  { t: 'Internship Certificate — Shentinelix Sphere', f: 'SHENTILINIX SPHERE PVT.LTD_Certificate.png' },
   pentest:      { t: 'Penetration Testing — Security Blue Team', f: 'penetration tester certificate.png' },
